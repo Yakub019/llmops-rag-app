@@ -36,8 +36,8 @@ jobs:
     timeout-minutes: 60
     env:
       # The project uses these two Groq keys for generation and evaluation.
-      GROQ_API_KEY_G: ${{ secrets.GROQ_API_KEY_G }}
-      GROQ_API_KEY_B: ${{ secrets.GROQ_API_KEY_B }}
+      GROQ_API_KEY_C: ${{ secrets.GROQ_API_KEY_C }}
+      GROQ_API_KEY_D: ${{ secrets.GROQ_API_KEY_D }}
       LANGFUSE_PUBLIC_KEY: ${{ secrets.LANGFUSE_PUBLIC_KEY }}
       LANGFUSE_SECRET_KEY: ${{ secrets.LANGFUSE_SECRET_KEY }}
       LANGFUSE_BASE_URL: https://us.cloud.langfuse.com

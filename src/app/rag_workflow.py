@@ -37,9 +37,9 @@ COLLECTION_NAME = "rag-demo"
 
 
 
-groq_api_key = os.getenv("GROQ_API_KEY_G")
+groq_api_key = os.getenv("GROQ_API_KEY_C")
 if not groq_api_key:
-    raise RuntimeError("GROQ_API_KEY_G is missing from .env.")
+    raise RuntimeError("GROQ_API_KEY_C is missing from .env.")
 
 llm1 = ChatGroq(
     model=app_params.llm,

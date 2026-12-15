@@ -78,9 +78,14 @@ class ThrottledGroqModel(OpenAIModel):
                 time.sleep(wait_seconds)
 
 
-api_key = os.getenv("GROQ_API_KEY_B")
+api_key = os.getenv("GROQ_API_KEY_D", "").strip()
 if not api_key:
-    raise RuntimeError("GROQ_API_KEY_B is missing from .env.")
+    raise RuntimeError("GROQ_API_KEY_D is missing from the environment or .env.")
+if any(character.isspace() for character in api_key):
+    raise RuntimeError(
+        "GROQ_API_KEY_D contains whitespace. Re-save the GitHub Actions secret "
+        "without spaces or line breaks."
+    )
 
 judge_model = ThrottledGroqModel(
     model=app_params.judge_llm,

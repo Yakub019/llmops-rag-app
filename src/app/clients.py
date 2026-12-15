@@ -29,9 +29,9 @@ handler.setFormatter(fmt=formatter)
 
 # shared llm client -- used by the RAG graph's generation step, the vector
 # store's contextual-compression retriever, and the /health dependency check
-groq_api_key = os.getenv("GROQ_API_KEY_G")
+groq_api_key = os.getenv("GROQ_API_KEY_C")
 if not groq_api_key:
-    raise RuntimeError("GROQ_API_KEY_G is missing from .env.")
+    raise RuntimeError("GROQ_API_KEY_C is missing from .env.")
 
 llm = ChatGroq(
     model=app_params.llm,
