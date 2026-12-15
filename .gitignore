@@ -10,3 +10,8 @@ wheels/
 .venv
 .env
 zlimit.py
+
+# Local MLflow tracking databases and artifacts
+mlflow-local.db
+mlflow-ci.db
+mlruns/

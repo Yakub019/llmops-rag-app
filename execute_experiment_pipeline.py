@@ -121,8 +121,11 @@ def return_code_files():
 
 
 if __name__ == "__main__":
-    # Use a local MLflow server by default; CI can use a job-local SQLite store.
-    mlflow.set_tracking_uri(os.getenv("MLFLOW_TRACKING_URI", "http://127.0.0.1:5000"))
+    # Use an isolated local SQLite store by default; override this when a
+    # shared MLflow tracking server is configured.
+    mlflow.set_tracking_uri(
+        os.getenv("MLFLOW_TRACKING_URI", "sqlite:///mlflow-local.db")
+    )
     
     # set the experiment name
     mlflow.set_experiment("rag-app")
