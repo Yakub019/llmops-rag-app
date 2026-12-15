@@ -1,0 +1,162 @@
+{
+  "c1f6c297-6844-4ca0-add6-9fcf69a619fc": {
+    "id": "c1f6c297-6844-4ca0-add6-9fcf69a619fc",
+    "name": "HIII",
+    "created_at": "2026-12-13T02:41:59.299988",
+    "is_named": true,
+    "messages": [
+      {
+        "role": "user",
+        "content": "HIII"
+      },
+      {
+        "role": "assistant",
+        "content": "I don't know based on the provided lecture context. "
+      },
+      {
+        "role": "user",
+        "content": "HLOO"
+      },
+      {
+        "role": "assistant",
+        "content": "I don't know based on the provided lecture context. "
+      },
+      {
+        "role": "user",
+        "content": "WHAT IS CAMPUSX"
+      },
+      {
+        "role": "assistant",
+        "content": "CampusX is a small AI\u2011focused team/company consisting of four people (soon five with an intern).  \n- **Founder:** Himanshu\u202fSingh  \n- **Owner:** Nitish\u202fSingh (removing him leaves three other employees)  \n- The team is working on several pipelines such as a **context\u2011engineering pipeline, LLM\u2011Ops pipeline, LLM\u2011evaluation pipeline**, and is preparing courses on context engineering and AI Pulse.  \n- They are over\u2011burdened with workload, and the organization is keeping some details (e.g., salary vs. share arrangements) confidential. "
+      },
+      {
+        "role": "user",
+        "content": "WHAT IS REGRESSION TESTING"
+      },
+      {
+        "role": "assistant",
+        "content": "Regression testing is the practice of re\u2011testing a software version after a change has been made to verify that the modification did not break existing functionality. In the example, after updating the chatbot\u2019s system prompt to make its tone kinder, regression testing would involve running the same tests that previously passed (e.g., checking responses about refunds) to ensure the chatbot still behaves correctly and no new issues were introduced. It is essentially \u201ctesting of change\u201d on a live or production system. "
+      }
+    ]
+  },
+  "ff9bff4b-1740-405a-a6bc-1fd5d3c22f40": {
+    "id": "ff9bff4b-1740-405a-a6bc-1fd5d3c22f40",
+    "name": "WHAT IS CONTEXTUAL RECALL",
+    "created_at": "2026-12-13T02:44:03.418853",
+    "is_named": true,
+    "messages": [
+      {
+        "role": "user",
+        "content": "WHAT IS CONTEXTUAL RECALL"
+      },
+      {
+        "role": "assistant",
+        "content": "**Contextual recall** is the recall metric used for a retrieval\u2011augmented system.  \nFor a single query it is calculated as  \n\n\\[\n\\text{recall} = \\frac{\\text{number of correct (relevant) documents retrieved in the top\u2011K results}}{\\text{total number of correct (relevant) documents for that query}}.\n\\]\n\nExample from the transcript: the query \u201cwhat are the prerequisites for the ML course\u201d has two correct documents (101 and\u202f103). The retriever returned the top\u20115 documents\u202f101,\u202f102,\u202f104,\u202f105,\u202f106, so only one of the two correct documents was retrieved. The recall for that query is therefore \\(1/2 = 0.5\\) (50\u202f%).  \n\nTo obtain the **contextual recall for the whole dataset**, the recall is computed for each query in the same way and then the values are averaged across all queries (often called \u201crecall at\u202fK\u201d). This averaged value indicates how successfully the retriever fetches relevant documents overall. "
+      },
+      {
+        "role": "user",
+        "content": "PRESCION"
+      },
+      {
+        "role": "assistant",
+        "content": "I don't know based on the provided lecture context. "
+      },
+      {
+        "role": "user",
+        "content": "CONTEXTUAL PRESCION"
+      },
+      {
+        "role": "assistant",
+        "content": "I don't know based on the provided lecture context. "
+      },
+      {
+        "role": "user",
+        "content": "WHAT IS LLMOPS"
+      },
+      {
+        "role": "assistant",
+        "content": "LLM\u202fOps is the set of practices and tools used to **develop, deploy, and manage large\u2011language models (LLMs)**. It evolved from DevOps (just as MLOps did for traditional machine\u2011learning models) and focuses specifically on the lifecycle of LLM\u2011based applications\u2014covering everything from model development through production deployment to ongoing monitoring and management. "
+      }
+    ]
+  },
+  "30bdd5ca-afca-48ff-a239-9e7c284ca6f3": {
+    "id": "30bdd5ca-afca-48ff-a239-9e7c284ca6f3",
+    "name": "what are golden dates and",
+    "created_at": "2026-12-13T02:46:45.176444",
+    "is_named": true,
+    "messages": [
+      {
+        "role": "user",
+        "content": "what are golden dates and where it used"
+      },
+      {
+        "role": "assistant",
+        "content": "I don't know based on the provided lecture context. "
+      },
+      {
+        "role": "user",
+        "content": "what is golden dataset"
+      },
+      {
+        "role": "assistant",
+        "content": "**Golden dataset** \u2013 a collection of question\u2011answer (input\u2011output) pairs that you create as the reference or \u201canswer key\u201d for evaluating a system.  \n\n- Each pair contains the query (or input) and the expected output that the scorer should award a perfect score for.  \n- It is called \u201cgolden\u201d (or \u201cprime\u201d) because it is produced from your own knowledge source/context, like extracting gold from a mine, and is meant to be a high\u2011quality, carefully crafted reference.  \n- The golden dataset is generated by humans (or a human\u2011in\u2011the\u2011loop process) and is stored for later use in end\u2011to\u2011end evaluation of the whole pipeline.  \n- Although useful for overall evaluation, it is incomplete for component\u2011wise assessment, which requires additional pieces such as the retrieved context. "
+      },
+      {
+        "role": "user",
+        "content": "where it used"
+      },
+      {
+        "role": "assistant",
+        "content": "- The term **\u201cSaaS Ecoplips\u201d** first appeared in news articles published in **February** (the transcript notes \u201cThis happened in February\u2026 Recently this term SaaS Ecoplips came back to surface\u201d).  \n- It resurfaced **again recently** because **Arnold\u202fBravo**\u2014the owner of **Thoma\u202fBravo**\u2014used the term in a new discussion (\u201cArnold Bravo used this term again\u2026 SaaS Ecoplips is over\u201d).  \n\nSo, the phrase was used in February news coverage and was later used again by Arnold\u202fBravo in more recent commentary. "
+      },
+      {
+        "role": "user",
+        "content": "what is aws"
+      },
+      {
+        "role": "assistant",
+        "content": "AWS (Amazon Web Services) is the cloud platform used in the curriculum for hosting and deploying the application. It provides:\n\n- **Compute instances** (AWS\u202fEC2) that serve as the machines where the server runs.  \n- **Traffic handling** (AWS\u202fALB \u2013 Application Load Balancer) that manages incoming requests and supports scaling.  \n- **Secret management** (AWS\u202fSecrets Manager) for safely storing API keys and other credentials.  \n- **Deployment tooling** (AWS\u202fCodeDeploy) to roll out new versions with strategies such as canary or blue\u2011green deployments.  \n- **Auto\u2011scaling** that automatically adds or removes instances based on traffic demand.  \n\nAWS is a paid service, but a free tier is available for initial use, allowing many of these components to be used without incurring charges if managed properly. "
+      },
+      {
+        "role": "user",
+        "content": "commands for it"
+      },
+      {
+        "role": "assistant",
+        "content": "**Interface\u2011related commands mentioned in the lecture**\n\n- **Open settings:** Click the three\u2011dot menu on the side and select **Settings**.  \n- **Turn on/off session logging:** In Settings, toggle the **Session logging** option.  \n- **Start a new chat:** Click the **New chat** button.  \n- **View chat history:** Click the **Chat histories** area.  \n- **Adjust text size:** In Settings, use the controls to increase or decrease the text size.  \n- **Edit the system prompt:** In Settings, locate the field labeled **System prompt** and type the desired instructions.  \n\n**Connector\u2011related commands**\n\n- **Open connectors:** Navigate to the **Connectors** section.  \n- **Search for a connector (e.g., Snowflake):** Use the search box, type \u201cSnowflake\u201d, and select it.  \n- **Authenticate a connector:** After selecting the connector, follow the prompts to provide authentication credentials.  \n- **Use the connector:** Once authenticated, you can invoke it through the connector interface as described.  \n\n**Plugin\u2011related command**\n\n- **Search for plugins:** Use the **Plugins** search feature to locate and add the desired plugin.  \n\n*The lecture does not provide any additional specific command syntax beyond the steps above.* "
+      },
+      {
+        "role": "user",
+        "content": "commands for aws"
+      },
+      {
+        "role": "assistant",
+        "content": "I don't know based on the provided lecture context. "
+      },
+      {
+        "role": "user",
+        "content": "online vs offline evaluation"
+      },
+      {
+        "role": "assistant",
+        "content": "**Offline Evaluation**\n- Performed while the system is being built, before it is deployed and before real users interact with it.  \n- Purpose: **check whether the application is working correctly** (correctness of the model, metrics such as faithfulness score, etc.).  \n- Example: measuring the faithfulness score of a RAG chatbot during development; reading a metric\u2019s description to see it is an offline metric.  \n\n**Online Evaluation**\n- Performed after the system is deployed and users are interacting with it.  \n- Purpose: **monitor whether the application is running normally in production** (normalcy, latency, token\u2011per\u2011second speed, user feedback such as thumbs\u2011down).  \n- Example: tracking latency or token\u2011per\u2011second speed of a deployed app; a user giving a thumbs\u2011down as feedback.  \n\n**Key Points**\n- Offline and online evaluations are **complementary**, not rivals; both are needed.  \n- Offline eval answers \u201cIs the application working correctly?\u201d  \n- Online eval answers \u201cIs the application working normally right now in production?\u201d   "
+      },
+      {
+        "role": "user",
+        "content": "what is llm evals"
+      },
+      {
+        "role": "assistant",
+        "content": "LLM evals are **systematic, repeatable tests used to judge an LLM or LLM\u2011powered system**.  \nThey are divided into two kinds:\n\n* **Model evals** \u2013 tests that evaluate the language model itself.  \n* **Application evals** \u2013 tests that evaluate applications built on top of an LLM.\n\nBoth fall under the broader notion of LLM evals, which encompass more than just tools (they also involve methods, criteria, and processes for judging performance). The terms \u201cmodel eval\u201d and \u201capplication eval\u201d are informal labels created for teaching purposes, not official terminology. "
+      },
+      {
+        "role": "user",
+        "content": "what is streaming"
+      },
+      {
+        "role": "assistant",
+        "content": "Streaming, in the context of LLM\u2011based applications, refers to delivering the model\u2019s output incrementally\u2014token (or word) by token\u2014rather than waiting for the entire response to be generated. The API receives the full prompt in one request, but returns the answer in a continuous, \u201cstreaming\u201d fashion so the user can see each token as it is produced, avoiding long waits for large outputs. "
+      }
+    ]
+  }
+}

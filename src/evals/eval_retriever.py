@@ -58,13 +58,13 @@ metrics = [
     ContextualRecallMetric(
         threshold=THRESHOLD,
         model=judge_model,
-        include_reason=False,
+        include_reason=True,
         async_mode=False
     ),
     ContextualPrecisionMetric(
         threshold=THRESHOLD,
         model=judge_model,
-        include_reason=False,
+        include_reason=True,
         async_mode=False
     ),
 ]

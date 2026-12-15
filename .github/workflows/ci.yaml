@@ -1,0 +1,73 @@
+name: CI Pipeline
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/ci.yaml
+      - .python-version
+      - params.yaml
+      - pyproject.toml
+      - uv.lock
+      - execute_experiment_pipeline.py
+      - mlflow_utils.py
+      - src/app/**
+      - src/config/**
+      - src/data/**
+      - src/evals/**
+      - data/processed/**
+      - data/evaluation/goldens/**
+      - Saved-embeddings/**
+  workflow_dispatch:
+
+# Experiment runs update the same local tracking database and shared external
+# services, so do not overlap them.
+concurrency:
+  group: ci-pipeline
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  experiment:
+    name: Run RAG experiment
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      # The project uses these two Groq keys for generation and evaluation.
+      GROQ_API_KEY_G: ${{ secrets.GROQ_API_KEY_G }}
+      GROQ_API_KEY_B: ${{ secrets.GROQ_API_KEY_B }}
+      LANGFUSE_PUBLIC_KEY: ${{ secrets.LANGFUSE_PUBLIC_KEY }}
+      LANGFUSE_SECRET_KEY: ${{ secrets.LANGFUSE_SECRET_KEY }}
+      LANGFUSE_BASE_URL: ${{ vars.LANGFUSE_BASE_URL }}
+      # Use a job-local MLflow database; no MLflow server is configured by this repo.
+      MLFLOW_TRACKING_URI: sqlite:///mlflow.db
+      DEEPEVAL_TELEMETRY_OPT_OUT: "YES"
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v7
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version-file: .python-version
+
+      - name: Set up uv
+        uses: astral-sh/setup-uv@20cfd1bf945f4377ade1205e4dbc17946fc9a30d
+        with:
+          enable-cache: true
+
+      - name: Install dependencies
+        run: uv sync --frozen
+
+      - name: Run experiment pipeline
+        run: uv run python execute_experiment_pipeline.py
+
+      - name: Show latest run
+        if: success()
+        run: |
+          echo "### Latest MLflow run" >> "$GITHUB_STEP_SUMMARY"
+          echo '```json' >> "$GITHUB_STEP_SUMMARY"
+          tail -n 6 historical_runs.json >> "$GITHUB_STEP_SUMMARY"
+          echo '```' >> "$GITHUB_STEP_SUMMARY"
