@@ -4,7 +4,7 @@ rag_app:
   llm: openai/gpt-oss-120b
   embedding_model: sentence-transformers/all-MiniLM-L6-v2
   embedding_dimensions: 384
-  chunk_size: 300
+  chunk_size: 270
   chunk_overlap: 30
   tokenizer_encoding: cl100k_base
   collection_name: rag-demo

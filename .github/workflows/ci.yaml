@@ -40,7 +40,7 @@ jobs:
       GROQ_API_KEY_B: ${{ secrets.GROQ_API_KEY_B }}
       LANGFUSE_PUBLIC_KEY: ${{ secrets.LANGFUSE_PUBLIC_KEY }}
       LANGFUSE_SECRET_KEY: ${{ secrets.LANGFUSE_SECRET_KEY }}
-      LANGFUSE_BASE_URL: ${{ vars.LANGFUSE_BASE_URL }}
+      LANGFUSE_BASE_URL: https://us.cloud.langfuse.com
       # Use a job-local MLflow database; no MLflow server is configured by this repo.
       MLFLOW_TRACKING_URI: sqlite:///mlflow.db
       DEEPEVAL_TELEMETRY_OPT_OUT: "YES"
